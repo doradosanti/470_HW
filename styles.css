@@ -1,0 +1,39 @@
+body, p {
+  font-style: calibri, helvetica;
+}
+
+h1, h2 {
+  font-family: Courier new;
+  color: red;
+}
+ul {
+  list-style-type: square;
+}
+ol {
+  list-style-type: lower-roman;
+}
+table, td { 
+  border: 2px solid black; 
+}
+tr:nth-child(even) {
+  background-color: lightgray;
+}
+tr:hover {
+  background-color: lightblue;
+}
+a:link {
+  color: red;
+}
+a:visited {
+  color: green;
+}
+input[button= submit] {
+  cursor: pointer;
+}
+
+button[type="submit"]:hover {
+  color: red;
+}
+button[type="submit"]{
+  color: green;
+}

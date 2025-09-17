@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Join - Urban Thread </title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <main>
+    <nav><a href="index.html">Back to Home</a></nav>
+
+    <h2>Join Our Community</h2>
+    <h4>Cash Rewards | Extra Deals | Exclusive Drops</h4>
+
+    <form action="#" method="POST">
+      <p>
+        <label for="first">First Name:</label>
+        <input type="text" name="first" id="first" required>
+      </p>
+      <p>
+        <label for="email">Email Address:</label>
+        <input type="email" name="email" id="email" required>
+      </p>
+      <p>
+        <label for="pass">Password:</label>
+        <input type="password" size="10" maxlength="10" required>
+      </p>
+      <div>
+        <label for="birthday">Birthday:</label>
+        <input type="date" name="birthday" id="birthday" required>
+      </div>
+      <p>Select shopping preferences:</p>
+      <div>
+        <input type="radio" name="preference" value="Women's" id="women">
+        <label for="women">Women's</label>
+      </div>
+      <div>
+        <input type="radio" name="preference" value="Men's" id="men">
+        <label for="men">Men's</label>
+      </div>
+      <div>
+        <input type="radio" name="preference" value="GenderNeutral" id="neutral">
+        <label for="neutral">Gender Neutral</label>
+      </div>
+      <div>
+        <label for="pieces">What pieces do you shop for most? (choose multiple)</label>
+        <select name="pieces" size="4" multiple>
+          <option value="Hoodies">Hoodies</option>
+          <option value="Tees/Tops">Tees/Tops</option>
+          <option value="Jeans">Jeans</option>
+          <option value="Cargos">Cargos</option>
+          <option value="Jackets">Jackets</option>
+          <option value="Sweatpants">Sweatpants</option>
+          <option value="Graphics">Graphics</option>
+          <option value="Basics">Basics</option>
+        </select>
+      </div>
+      <p>Notifications:</p>
+      <div>
+        <label for="item1">Notify when new drops release</label>
+        <input type="checkbox" name="item1" id="item1">
+      </div>
+      <div>
+        <label for="item2">Notify when items are restocked</label>
+        <input type="checkbox" name="item2" id="item2">
+      </div>
+      <p>
+      <button type="submit">Submit</button>
+      </p>
+    </form>
+  </main>
+</body>
+</html>
